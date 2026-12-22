@@ -1,0 +1,440 @@
+.page {
+  padding: 20px 0 64px;
+  background: #ffffff;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.82rem;
+  color: #666666;
+}
+
+.breadcrumbs a {
+  color: #666666;
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  color: #841413;
+  text-decoration: underline;
+}
+
+.crumbCurrent {
+  color: #1f1f1f;
+  font-weight: 500;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ece4d8;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 600;
+  color: #841413;
+  text-transform: capitalize;
+  line-height: 1.2;
+}
+
+.description {
+  margin: 0;
+  max-width: 680px;
+  font-family: var(--font-body), "Noto Serif", Georgia, serif;
+  font-size: 0.94rem;
+  color: #555555;
+  line-height: 1.55;
+}
+
+.itemCount {
+  margin: 4px 0 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.86rem;
+  color: #666666;
+  font-weight: 500;
+}
+
+/* Controls bar */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.leftControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.rightControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.filterToggleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1.5px solid #d4ccc0;
+  background: #fffaf0;
+  color: #1f1f1f;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.filterToggleBtn:hover,
+.filterToggleBtnActive {
+  border-color: #841413;
+  color: #841413;
+  background: #fdf2f2;
+}
+
+.activeBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #841413;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.clearInlineBtn {
+  border: none;
+  background: transparent;
+  color: #841413;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.sortWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.84rem;
+  color: #555555;
+}
+
+.sortSelect {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1.5px solid #d4ccc0;
+  background: #ffffff;
+  color: #1f1f1f;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sortSelect:focus {
+  outline: none;
+  border-color: #841413;
+}
+
+.densityToggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 999px;
+  background: #faf7f2;
+  border: 1px solid #e2d8c9;
+}
+
+.densityBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: #555555;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.densityBtnActive {
+  background: #841413;
+  color: #ffffff;
+}
+
+/* Filter Panel */
+.filterPanel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 24px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  background: #faf7f2;
+  border: 1px solid #e6dccd;
+  animation: slideDown 0.2s ease;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filterLabel {
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #666666;
+}
+
+.chipRow {
+  display: flex;
+  gap: 8px;
+}
+
+.chip {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid #d4ccc0;
+  background: #ffffff;
+  color: #1f1f1f;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.chipActive {
+  background: #841413;
+  border-color: #841413;
+  color: #ffffff;
+}
+
+.priceInputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.priceInputWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.currencyPrefix {
+  position: absolute;
+  left: 11px;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.84rem;
+  color: #666666;
+  pointer-events: none;
+}
+
+.priceInput {
+  width: 118px;
+  height: 36px;
+  padding: 0 10px 0 24px;
+  border-radius: 8px;
+  border: 1px solid #d4ccc0;
+  background: #ffffff;
+  color: #1f1f1f;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.85rem;
+}
+
+.priceInput:focus {
+  outline: none;
+  border-color: #841413;
+}
+
+.resetBtn {
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid #841413;
+  background: transparent;
+  color: #841413;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.resetBtn:hover {
+  background: #841413;
+  color: #ffffff;
+}
+
+/* Grids */
+.gridDefault {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gridCompact {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.progressText {
+  margin: 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.85rem;
+  color: #666666;
+}
+
+.progressBar {
+  width: 240px;
+  height: 4px;
+  border-radius: 999px;
+  background: #ece4d8;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 999px;
+  background: #841413;
+  transition: width 0.25s ease;
+}
+
+.loadMoreBtn {
+  padding: 13px 34px;
+  border-radius: 999px;
+  border: 1.5px solid #841413;
+  background: #ffffff;
+  color: #841413;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.loadMoreBtn:hover {
+  background: #841413;
+  color: #ffffff;
+}
+
+/* Empty state */
+.emptyState {
+  padding: 56px 24px;
+  text-align: center;
+  border-radius: 14px;
+  background: #faf7f2;
+  border: 1px solid #ece3d4;
+}
+
+.emptyTitle {
+  margin: 0 0 8px;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: 1.4rem;
+  color: #841413;
+}
+
+.emptyText {
+  margin: 0 0 20px;
+  font-family: var(--font-body), "Noto Serif", Georgia, serif;
+  font-size: 0.92rem;
+  color: #555555;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1100px) {
+  .gridCompact {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .gridDefault {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .gridCompact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .rightControls {
+    justify-content: space-between;
+  }
+  .resetBtn {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .filterPanel {
+    animation: none;
+  }
+  .progressFill {
+    transition: none;
+  }
+}

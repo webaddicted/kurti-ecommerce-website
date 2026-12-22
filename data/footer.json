@@ -1,0 +1,26 @@
+{
+  "blurb": "Discover timeless Indian ethnic wear — handcrafted Anarkali suit sets, Lehenga Cholis, Sarees, Shararas & Festive Gowns. Free shipping all over India.",
+  "categoriesTitle": "CATEGORIES",
+  "categories": [
+    { "label": "Home", "href": "/" },
+    { "label": "Best sellers", "href": "/collections/bestseller" },
+    { "label": "Shop All", "href": "/collections/shop-all" },
+    { "label": "New Arrivals", "href": "/collections/new-arrivals" },
+    { "label": "Shop by Category", "href": "/collections/shop-all" },
+    { "label": "Sale/Offers", "href": "/collections/offers" },
+    { "label": "Contact", "href": "/pages/contact" }
+  ],
+  "policiesTitle": "POLICIES",
+  "policies": [
+    { "label": "Search", "href": "/search" },
+    { "label": "Contact Information", "href": "/policies/contact-information" },
+    { "label": "Privacy Policy", "href": "/policies/privacy-policy" },
+    { "label": "Refund Policy", "href": "/policies/refund-policy" },
+    { "label": "Terms of Service", "href": "/policies/terms-of-service" }
+  ],
+  "newsletter": {
+    "placeholder": "Email address",
+    "buttonLabel": "Sign up",
+    "successMessage": "Thanks for subscribing."
+  }
+}

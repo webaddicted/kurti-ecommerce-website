@@ -20,6 +20,10 @@
 # production
 /build
 
+# local demo contact & newsletter submissions
+/data/contact-submissions.json
+/data/newsletter-subscribers.json
+
 # misc
 .DS_Store
 *.pem

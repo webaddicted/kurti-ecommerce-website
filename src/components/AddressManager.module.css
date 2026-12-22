@@ -1,0 +1,397 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #841413;
+}
+
+.countText {
+  margin: 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.78rem;
+  color: #666666;
+}
+
+.addNewBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid #841413;
+  background: #ffffff;
+  color: #841413;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.addNewBtn:hover {
+  background: #841413;
+  color: #ffffff;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.listSingle {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #e4dbcf;
+  background: #ffffff;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.cardSelectable {
+  cursor: pointer;
+}
+
+.cardSelectable:hover {
+  border-color: #c9a227;
+}
+
+.cardSelected {
+  border-color: #841413;
+  background: #fdf9f3;
+  box-shadow: 0 2px 12px rgba(132, 20, 19, 0.08);
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.radioRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.radio {
+  width: 17px;
+  height: 17px;
+  accent-color: #841413;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.name {
+  margin: 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1f1f1f;
+}
+
+.badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.badgeLabel {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f3ede2;
+  color: #5b4930;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badgeDefault {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #841413;
+  color: #ffffff;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badgeSelected {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #eef7ee;
+  color: #215b24;
+  border: 1px solid #bddbbc;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.addressText {
+  margin: 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: #4a4a4a;
+}
+
+.phone {
+  margin: 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.81rem;
+  color: #555555;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+  padding-top: 8px;
+  border-top: 1px solid #f0e8dc;
+}
+
+.actionBtn {
+  border: none;
+  background: transparent;
+  padding: 2px 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #841413;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.actionBtnMuted {
+  color: #555555;
+}
+
+.actionBtnDanger {
+  color: #b42318;
+}
+
+.empty {
+  padding: 24px 18px;
+  border-radius: 12px;
+  background: #faf7f2;
+  border: 1px dashed #d4c6b0;
+  text-align: center;
+}
+
+.emptyTitle {
+  margin: 0 0 6px;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: 1.05rem;
+  color: #841413;
+}
+
+.emptyText {
+  margin: 0 0 14px;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.84rem;
+  color: #666666;
+}
+
+/* Address Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #faf7f2;
+  border: 1px solid #e4dbcf;
+}
+
+.formTitle {
+  margin: 0;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: 1.05rem;
+  color: #841413;
+}
+
+.labelGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.labelPill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #d4ccc0;
+  background: #ffffff;
+  color: #333333;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.labelPillActive {
+  border-color: #841413;
+  background: #841413;
+  color: #ffffff;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #333333;
+}
+
+.field input,
+.field select {
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #d4ccc0;
+  background: #ffffff;
+  color: #1f1f1f;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.88rem;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #841413;
+  box-shadow: 0 0 0 2px rgba(132, 20, 19, 0.12);
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.82rem;
+  color: #333333;
+  cursor: pointer;
+}
+
+.checkboxRow input {
+  width: 16px;
+  height: 16px;
+  accent-color: #841413;
+}
+
+.error {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fdf2f2;
+  color: #b42318;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.8rem;
+}
+
+.formActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: none;
+  background: #841413;
+  color: #ffffff;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btnPrimary:hover {
+  background: #5f0e0d;
+}
+
+.btnSecondary {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid #d4ccc0;
+  background: #ffffff;
+  color: #333333;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btnSecondary:hover {
+  border-color: #841413;
+  color: #841413;
+}
+
+@media (max-width: 749px) {
+  .list,
+  .grid2,
+  .grid3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,225 @@
+.page {
+  padding: 32px 0 64px;
+  background: #ffffff;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ece4d8;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 600;
+  color: #841413;
+}
+
+.count {
+  margin: 0;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.88rem;
+  color: #666666;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ece3d6;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 24px rgba(132, 20, 19, 0.08);
+  transform: translateY(-2px);
+}
+
+.imgLink {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+  background: #faf7f2;
+  overflow: hidden;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.card:hover .img {
+  transform: scale(1.04);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  flex: 1;
+}
+
+.itemTitle {
+  margin: 0;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #1f1f1f;
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.itemTitle:hover {
+  color: #841413;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--font-accent), "Inter", sans-serif;
+}
+
+.salePrice {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #9b2335;
+}
+
+.comparePrice {
+  font-size: 0.82rem;
+  color: #777777;
+  text-decoration: line-through;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.moveBtn {
+  flex: 1;
+  height: 38px;
+  border-radius: 999px;
+  border: none;
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.18s ease;
+}
+
+.moveBtn:hover {
+  background: #333333;
+}
+
+.removeBtn {
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid #d4ccc0;
+  background: #ffffff;
+  color: #555555;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.removeBtn:hover {
+  border-color: #841413;
+  color: #841413;
+}
+
+.empty {
+  padding: 64px 24px;
+  text-align: center;
+  border-radius: 16px;
+  background: #faf7f2;
+  border: 1px solid #ece3d4;
+}
+
+.emptyIcon {
+  margin: 0 auto 14px;
+  color: #c9a227;
+}
+
+.emptyTitle {
+  margin: 0 0 8px;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: 1.55rem;
+  color: #841413;
+}
+
+.emptyText {
+  margin: 0 0 22px;
+  font-family: var(--font-body), "Noto Serif", Georgia, serif;
+  font-size: 0.95rem;
+  color: #555555;
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 30px;
+  border-radius: 999px;
+  background: #841413;
+  color: #ffffff;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.18s ease;
+}
+
+.ctaBtn:hover {
+  background: #5f0e0d;
+}
+
+.loading {
+  padding: 48px 0;
+  text-align: center;
+  font-family: var(--font-accent), "Inter", sans-serif;
+  color: #666666;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    gap: 12px;
+  }
+  .actions {
+    flex-direction: column;
+  }
+}

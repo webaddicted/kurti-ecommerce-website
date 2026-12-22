@@ -1,0 +1,157 @@
+{
+  "heroSlides": [
+    {
+      "link": "/collections/navratri-sell",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/Banner_6_jpg.jpg?v=1790687339",
+      "image": "/assets/hero/Banner_6_jpg.jpg",
+      "alt": "Navratri Collection \u2014 Jina Fashion Hub"
+    },
+    {
+      "link": "/collections/anarkali-suit-set",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/Banner_7_jpg.jpg?v=1790687339",
+      "image": "/assets/hero/Banner_7_jpg.jpg",
+      "alt": "Festive Anarkali Suit Sets \u2014 Jina Fashion Hub"
+    },
+    {
+      "link": "/collections/anarkali-suit-set",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/photo_6143169475721761607_y.jpg?v=1789453906",
+      "image": "/assets/hero/photo_6143169475721761607_y.jpg",
+      "alt": "Designer Ethnic Wear Banner \u2014 Jina Fashion Hub"
+    },
+    {
+      "link": "/collections/anarkali-suit-set",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/Ganesh_Chaturthi_2_jpg.jpg?v=1789130174",
+      "image": "/assets/hero/Ganesh_Chaturthi_2_jpg.jpg",
+      "alt": "Ganesh Chaturthi Festive Edit \u2014 Jina Fashion Hub"
+    },
+    {
+      "link": "/collections/anarkali-suit-set",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/photo_6143169475721761603_y.jpg?v=1789881015",
+      "image": "/assets/hero/photo_6143169475721761603_y.jpg",
+      "alt": "Signature Festive Collection \u2014 Jina Fashion Hub"
+    },
+    {
+      "link": "/collections/anarkali-suit-set",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/Ganesh_Chaturthi_1_jpg.jpg?v=1789130147",
+      "image": "/assets/hero/Ganesh_Chaturthi_1_jpg.jpg",
+      "alt": "Ganesh Chaturthi Special Collection \u2014 Jina Fashion Hub"
+    }
+  ],
+  "categories": [
+    {
+      "handle": "anarkali-suit-set",
+      "path": "/collections/anarkali-suit-set",
+      "title": "Anarkali suit",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/3.png?v=1776680038",
+      "image": "/assets/categories/3.png"
+    },
+    {
+      "handle": "lahenga-choli",
+      "path": "/collections/lahenga-choli",
+      "title": "Lehanga choli",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/5.png?v=1776680037",
+      "image": "/assets/categories/5.png"
+    },
+    {
+      "handle": "sarees",
+      "path": "/collections/sarees",
+      "title": "Saree",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/4.png?v=1776680038",
+      "image": "/assets/categories/4.png"
+    },
+    {
+      "handle": "sharara",
+      "path": "/collections/sharara",
+      "title": "Sharara",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/6.png?v=1776680037",
+      "image": "/assets/categories/6.png"
+    },
+    {
+      "handle": "gown-duppata",
+      "path": "/collections/gown-duppata",
+      "title": "Gown & Duppata",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/Collection_Badge.png?v=1786877914",
+      "image": "/assets/categories/Collection_Badge.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top-products-dots",
+      "title": "\u2022\u2022\u2022 Top Products \u2022\u2022\u2022",
+      "viewAllHref": "/collections/anarkali-suit-set",
+      "viewAllLabel": "View All",
+      "productHandles": [
+        "yellow-crunchy-silk-sequins-anarkali-sharara-suit-set-3-pcs",
+        "crunchy-silk-sequins-embroidered-anarkali-sharara-suit-set-3-pcs",
+        "myra-pink-sequins-silk-anarkali-set",
+        "black-georgette-embroidered-festival-gown-set-with-dupatta-2-pcs",
+        "vichitra-sequins-embroidered-festival-gown-set-with-dupatta-2-pcs",
+        "yellow-silk-sequins-embroidered-anarkali-suit-set-3-pcs",
+        "blue-silk-sequins-embroidered-anarkali-suit-set-3-pcs",
+        "red-silk-sequins-embroidered-anarkali-suit-set-3-pcs"
+      ]
+    },
+    {
+      "id": "premium-design",
+      "title": "\u2022\u2022\u2022 Premium Design \u2022\u2022\u2022",
+      "viewAllHref": "/collections/lahenga-choli",
+      "viewAllLabel": "View All",
+      "productHandles": [
+        "purple-georgette-embroidered-festival-gown-set-with-dupatta-2-pcs-1",
+        "red-vichitra-embroidered-lehenga-choli-set-with-koti-3-pcs",
+        "green-gamathi-work-cotton-navratri-lehenga-choli-set-with-koti-3-pcs",
+        "pink-sequins-zari-embroidered-slit-kurta-sharara-suit-set-3-pcs",
+        "gold-crush-wedding-lehenga-choli-set-with-embroidered-shrug-3-pcs",
+        "emerald-green-wedding-lehenga-choli-set-with-embroidered-shrug-3-pcs",
+        "golden-pure-kanjivaram-silk-saree-with-blouse",
+        "pink-gamathi-work-cotton-navratri-lehenga-choli-set-with-koti-3-pcs"
+      ]
+    },
+    {
+      "id": "top-products",
+      "title": "\u2022\u2022\u2022 Best Sellers \u2022\u2022\u2022",
+      "viewAllHref": "/collections/bestseller",
+      "viewAllLabel": "View All",
+      "productHandles": [
+        "blue-silk-sequins-embroidered-anarkali-suit-set-3-pcs",
+        "red-silk-sequins-embroidered-anarkali-suit-set-3-pcs",
+        "off-white-silk-sequins-embroidered-anarkali-suit-set-3-pcs",
+        "pink-sequins-zari-embroidered-slit-kurta-sharara-suit-set-3-pcs",
+        "lavender-satin-silk-wedding-lehenga-choli-set-2-pcs",
+        "navy-blue-vichitra-embroidered-festival-lehenga-choli-set-with-dupatta-3-pcs",
+        "crunchy-silk-sequins-embroidered-anarkali-sharara-suit-set-3-pcs",
+        "emerald-green-rangoli-silk-embroidered-lehenga-choli-set-3-pcs"
+      ]
+    },
+    {
+      "id": "new-arrival",
+      "title": "\u2022\u2022\u2022 New Arrival \u2022\u2022\u2022",
+      "viewAllHref": "/collections/new-arrivals",
+      "viewAllLabel": "View All",
+      "productHandles": [
+        "aaravi-sequins-embroidery-party-gown-set",
+        "anvika-rani-pink-sequin-designer-lehenga-choli",
+        "aisha-purple-zari-sequins-luxury-anarkali-suit-set",
+        "elara-wine-sequins-designer-gown-set",
+        "rose-pink-pure-kanjivaram-silk-saree-with-blouse",
+        "lavender-wedding-lehenga-choli-set-with-embroidered-shrug-3-pcs",
+        "aarohi-off-white-zari-embroidery-anarkali-suit-set",
+        "blue-fendy-chiffon-silk-designer-saree-with-blouse"
+      ]
+    }
+  ],
+  "secondaryHeroSlides": [
+    {
+      "link": "/collections/anarkali-suit-set",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/photo_6143169475721761603_y.jpg?v=1789881015",
+      "image": "/assets/hero/photo_6143169475721761603_y.jpg",
+      "alt": "Signature Festive Collection \u2014 Jina Fashion Hub"
+    },
+    {
+      "link": "/collections/anarkali-suit-set",
+      "imageUrl": "https://jinafashionhub.com/cdn/shop/files/Ganesh_Chaturthi_1_jpg.jpg?v=1789130147",
+      "image": "/assets/hero/Ganesh_Chaturthi_1_jpg.jpg",
+      "alt": "Ganesh Chaturthi Special Collection \u2014 Jina Fashion Hub"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Jina Fashion Hub",
+  "announcement": "🎉 Get extra 10% discount on prepaid order",
+  "announcements": [
+    "🎉 Get extra 10% discount on prepaid order",
+    "Free Shipping All Over India"
+  ],
+  "currency": "INR",
+  "logoUrl": "https://jinafashionhub.com/cdn/shop/files/jina-fashion-hub-wide-logo-2026-09-15_66ab0f66-6786-44f7-99b6-5fcd389dc0b2.png?height=60&v=1789449848",
+  "primaryColor": "#841413",
+  "backgroundColor": "#ffffff",
+  "headingFont": "Libre Baskerville",
+  "bodyFont": "system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, sans-serif",
+  "logo": "/assets/logo/jina-fashion-hub-wide-logo-2026-09-15_66ab0f66-6786-44f7-99b6-5fcd389dc0b2.png"
+}

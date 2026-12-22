@@ -1,0 +1,23 @@
+{
+  "mainMenu": [
+    { "label": "Home", "href": "/" },
+    { "label": "Best sellers", "href": "/collections/bestseller" },
+    { "label": "Shop All", "href": "/collections/shop-all" },
+    { "label": "New Arrivals", "href": "/collections/new-arrivals" },
+    {
+      "label": "Shop by Category",
+      "href": "/collections/shop-all",
+      "children": [
+        { "label": "Anarkali suit set", "href": "/collections/anarkali-suit-set" },
+        { "label": "lahenga choli", "href": "/collections/lahenga-choli" },
+        { "label": "Sarees", "href": "/collections/sarees" },
+        { "label": "sharara", "href": "/collections/sharara" },
+        { "label": "Gown & Duppata", "href": "/collections/gown-duppata" },
+        { "label": "Festival Sell", "href": "/collections/festival-sale" },
+        { "label": "Navratri Collection", "href": "/collections/navratri-sell" }
+      ]
+    },
+    { "label": "Sale/Offers", "href": "/collections/offers" },
+    { "label": "Contact", "href": "/pages/contact" }
+  ]
+}
