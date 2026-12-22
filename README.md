@@ -2,6 +2,27 @@
 
 <img src="./public/assets/logo/jina-fashion-hub-wide-logo-2026-09-15_66ab0f66-6786-44f7-99b6-5fcd389dc0b2.png" alt="Jina Fashion Hub Logo" width="320" />
 
+<p>
+  <code>#Ecommerce</code>
+  <code>#IndianEthnicWear</code>
+  <code>#KurtiStore</code>
+  <code>#FashionStorefront</code>
+  <code>#AnarkaliSuit</code>
+  <code>#LehengaCholi</code>
+  <code>#SareeCollection</code>
+  <code>#NextJS</code>
+  <code>#NextJS16</code>
+  <code>#React19</code>
+  <code>#TypeScript</code>
+  <code>#TailwindCSS</code>
+  <code>#Turbopack</code>
+  <code>#AppRouter</code>
+  <code>#ResponsiveDesign</code>
+  <code>#PredictiveSearch</code>
+  <code>#MultiAddressCheckout</code>
+  <code>#ShoppingCart</code>
+</p>
+
 # Jina Fashion Hub
 
 **Fashion for a Beautiful You — A Modern Indian Ethnic Wear E-Commerce Storefront**
