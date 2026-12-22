@@ -1,6 +1,21 @@
 <div align="center">
 
-<img src="./public/assets/logo/jina-fashion-hub-wide-logo-2026-09-15_66ab0f66-6786-44f7-99b6-5fcd389dc0b2.png" alt="Jina Fashion Hub Logo" width="320" />
+# Jina Fashion Hub
+
+**Fashion for a Beautiful You — Indian Ethnic Wear E-Commerce Storefront**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?logo=vercel)](https://kurti-ecommerce-website.vercel.app)
+[![Next.js](https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.3.1-61dafb?logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3.3-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
+[![ESLint](https://img.shields.io/badge/ESLint-10-4b32c3?logo=eslint)](https://eslint.org/)
+
+<br />
+
+<img src="./public/assets/logo/jina-fashion-hub-wide-logo-2026-09-15_66ab0f66-6786-44f7-99b6-5fcd389dc0b2.png" alt="Jina Fashion Hub Logo" width="340" />
+
+<br />
 
 <p>
   <code>#Ecommerce</code>
@@ -23,47 +38,42 @@
   <code>#ShoppingCart</code>
 </p>
 
-# Jina Fashion Hub
-
-**Fashion for a Beautiful You — A Modern Indian Ethnic Wear E-Commerce Storefront**
-
-[![Next.js](https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.3.1-61dafb?logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3.3-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
-[![ESLint](https://img.shields.io/badge/ESLint-10-4b32c3?logo=eslint)](https://eslint.org/)
-
 </div>
+
+---
+
+## Important URLs
+
+| Resource | Link |
+| :--- | :--- |
+| **Live Demo** | [https://kurti-ecommerce-website.vercel.app](https://kurti-ecommerce-website.vercel.app) |
+| **GitHub Repository** | [https://github.com/webaddicted/kurti-ecommerce-website](https://github.com/webaddicted/kurti-ecommerce-website) |
+| **Reference Website** | [https://jinafashionhub.com/](https://jinafashionhub.com/) |
+| **Documentation** | [Installation & Setup](#installation--setup) · [Technical Details](#technical-details) |
+| **API Documentation** | [API Endpoints](#api-endpoints) · [Live `/api/products`](https://kurti-ecommerce-website.vercel.app/api/products) · [Live `/api/search`](https://kurti-ecommerce-website.vercel.app/api/search) |
+| **Support / Contact** | [Contact Page](https://kurti-ecommerce-website.vercel.app/pages/contact) · [info.jinafashionhub@gmail.com](mailto:info.jinafashionhub@gmail.com) |
 
 ---
 
 ## Short Description
 
-A responsive, full-featured Next.js 16 storefront inspired by [jinafashionhub.com](https://jinafashionhub.com/) for browsing and shopping Indian ethnic wear — Anarkali Suit Sets, Lehenga Cholis, Sarees, Shararas, and Festive Gowns — backed by a 122-product local JSON catalog, interactive animations, predictive search, wishlist, rich product detail pages, and multi-address checkout.
+A responsive, full-featured **Next.js 16** e-commerce storefront inspired by [jinafashionhub.com](https://jinafashionhub.com/) for browsing and shopping Indian ethnic wear — Anarkali Suit Sets, Lehenga Cholis, Sarees, Shararas, and Festive Gowns — backed by a 122-product local JSON catalog, smooth CSS animations, predictive search, wishlist, detailed product pages, and multi-address checkout.
 
 ---
 
 ## Long Description
 
-**Jina Fashion Hub** recreates the warm, festive shopping experience of a boutique Indian fashion store using the **Next.js App Router (Turbopack)**, **React 19**, **TypeScript (`strict: true`)**, and **Tailwind CSS 4** paired with scoped CSS Modules.
+**Jina Fashion Hub** brings the warm, festive shopping experience of a boutique Indian fashion label into a fast, modern **Next.js App Router (Turbopack)** web application built with **React 19**, **TypeScript (`strict: true`)**, **Tailwind CSS 4**, and scoped CSS Modules.
 
-The visual system pairs regal **maroon (`#841413`)**, **warm cream (`#FFFAF0`)**, and **gold (`#C9A227`)** accents with Google Fonts (**Playfair Display**, **Noto Serif**, and **Inter**) to present traditional apparel cleanly across desktop, tablet, and mobile viewports.
+### Purpose
+To provide a polished, zero-dependency storefront architecture that faithfully reproduces a real-world Indian ethnic wear catalog (`122` products, `13` collections, `INR` pricing) without requiring an external database, CMS, or paid SaaS backend to run locally or deploy on Vercel.
 
-Every core e-commerce journey works locally out of the box:
-- **Editorial Discovery:** Rotating announcement bar, first-visit `FIRSTORDER25` offer modal, primary (6-slide) and secondary (2-slide) hero carousels with blurred ambient framing for portrait banners, 5 gold-ringed category circles, 4 distinct 8-product homepage grids, and an interactive **Watch & Shop** lookbook carousel with lightbox preview and size picker.
-- **Smart Browsing & Search:** 13 collection definitions with availability and INR price-range filtering, 6 sort modes, **Default (3-col) / Zoom out (6-col)** density toggle, Load More pagination, plus a live uncached predictive search modal (`/api/search`, `no-store`) and `/search?q=` results page.
-- **Complete Product Detail Pages:** Zoomable gallery and lightbox, interactive **Size Chart** modal (Standard Suit & Pent measurement tables), `XS–3XL` size variant pills, quantity stepper, Wishlist toggle, `Add to cart` / `Buy it now`, 2×2 trust badges, dynamic EMI calculator, collapsible specification & shipping accordions, local customer reviews with submission form, related products, and a scroll-triggered sticky bottom Add-to-Cart bar.
-- **Cart, Multi-Address Book & Local Checkout:** Persistent slide-over Cart Drawer and 2-column `/cart` page with coupon support (`FIRSTORDER25`, `PREPAID10`), plus a shared reactive **multi-address store** (`Home` / `Work` / `Other`) to manage addresses at `/account/addresses`, select them **before checkout** on `/cart`, and **change or add addresses directly on the checkout screen**.
-
----
-
-## Demo Video
-
-A real walkthrough recorded directly from the running application (`http://localhost:3000/`) covering the homepage hero carousel, category circles, `Watch & Shop` lookbook lightbox, secondary festive banner, maroon footer, predictive search, product detail page, `Size Chart` modal, Cart Drawer, `/account/addresses`, and switching delivery addresses inside the Checkout modal.
-
-[![Watch Jina Fashion Hub Demo Video](./docs/demo-preview.gif)](./docs/demo.mp4)
-
-> **Full Video:** [Watch / Download `docs/demo.mp4`](./docs/demo.mp4) (H.264, `960×540`, ~24s, **1.6 MB**) · Inline preview: `docs/demo-preview.gif` (`640×360`, **1.6 MB**)
+### Functionality & Benefits
+- **Editorial Discovery:** Rotating promotional announcement bar, first-visit `FIRSTORDER25` welcome offer modal, primary (6-slide) and secondary (2-slide) hero carousels with ambient blurred framing for portrait artwork, 5 gold-ringed category circles, 4 distinct 8-product homepage grids, and an interactive **Watch & Shop** lookbook carousel with lightbox size selection.
+- **Smart Browsing & Search:** Collection pages with availability and INR price-range filters, 6 sort modes, **Default (3-col) / Zoom out (6-col)** density toggle, and progressive **Load More** pagination, plus an uncached predictive search modal (`/api/search?v=2`, `no-store`) and server-rendered `/search?q=` page.
+- **Complete Product Evaluation:** Rich Product Detail Pages featuring zoomable galleries and lightbox, an interactive **Size Chart** modal (Standard Suit & Pent measurement tables), `XS–3XL` size variant pills, quantity stepper, Wishlist toggle, `Add to cart` / `Buy it now`, 2×2 trust badges, dynamic EMI calculator, collapsible specification & shipping accordions, local customer reviews with submission form, related products, and a scroll-triggered sticky bottom Add-to-Cart bar.
+- **Cart, Multi-Address Book & Local Checkout:** Persistent slide-over Cart Drawer and 2-column `/cart` page with coupon support (`FIRSTORDER25`, `PREPAID10`), plus a shared reactive **multi-address store** (`Home` / `Work` / `Other`) to manage addresses at `/account/addresses`, choose them **before checkout** on `/cart`, and **switch or add addresses directly on the checkout screen**.
+- **Accessible & Production-Ready:** Single keyboard tab stop per product card, Escape/outside-click handling across overlays, high-contrast white footer links on maroon, `prefers-reduced-motion` support, genuine HTTP `404` responses, and clean `next build` output deployed live on Vercel.
 
 ---
 
@@ -111,35 +121,44 @@ A real walkthrough recorded directly from the running application (`http://local
 
 ---
 
+## Demo Video
+
+Recorded directly from the actual running application (`http://localhost:3000/`) covering the homepage hero carousel, category circles, `Watch & Shop` lookbook lightbox, secondary festive banner, maroon footer, predictive search, product detail page, `Size Chart` modal, Cart Drawer, `/account/addresses`, and switching delivery addresses inside the Checkout modal.
+
+[![Watch Jina Fashion Hub Demo Video](./docs/demo-preview.gif)](./docs/demo.mp4)
+
+> **Video File:** [Watch / Download `docs/demo.mp4`](./docs/demo.mp4) (H.264, `960×540`, ~24s, **1.6 MB**) · Inline preview: `docs/demo-preview.gif` (`640×360`, **1.6 MB**)
+
+---
+
 ## Features
 
 ### Design System, Chrome & Animations
 - Official brand logo and favicon (`public/favicon.png`).
 - Google Fonts via `next/font/google`: `Playfair Display` (headings), `Noto Serif` (editorial copy), `Inter` (UI/prices/badges).
-- Exact brand palette (`#841413` maroon, `#FFFAF0` cream header, `#9B2335` sale price maroon, `#C9A227` heritage gold, `#FAF7F2` surface).
-- Rotating `AnnouncementBar` with prev/next chevron buttons, auto-advance, and pause-on-hover.
+- Brand color palette: maroon `#841413`, cream header `#FFFAF0`, price maroon `#9B2335`, gold `#C9A227`, surface `#FAF7F2`.
+- Rotating `AnnouncementBar` with prev/next arrows, auto-advance, and pause-on-hover.
 - Sticky warm-cream `Header` with scroll elevation, hover + click `Shop by Category` dropdown (7 categories + `Shop All Collections`), and Escape/outside/link dismissal.
 - Mobile header layout (Hamburger + Search left, centered logo, Account + Cart right) with animated slide-out drawer and expandable category accordion.
 - First-visit `WelcomePopup` offering `FIRSTORDER25` with one-click copy and toast feedback.
 - Standalone `NewsletterSection` plus maroon `#841413` `Footer` with 8px solid gold top divider and high-contrast white links.
-- CSS keyframe animations (`fadeIn`, `slideInRight`, `scaleIn`, `slpProgressBar`, `kenBurns`, `toastIn`, `announcementIn`), `ScrollReveal` intersection observer, and `@media (prefers-reduced-motion: reduce)` guard.
+- CSS keyframe animations (`fadeIn`, `slideInRight`, `scaleIn`, `slpProgressBar`, `kenBurns`, `toastIn`, `announcementIn`), `ScrollReveal` intersection observer, and `@media (prefers-reduced-motion: reduce)` support.
 
 ### Merchandising & Discovery
-- Reusable `HeroCarousel` (`primary` 6 slides, `secondary` 2 slides) with crossfade, arrows, dot progress bar, touch swipe, pause-on-hover, and ambient blurred backdrop for portrait artwork so text is never clipped.
-- Mobile-safe `2:1` hero framing with a compact bottom control strip (`<` dots `>`).
-- 5 gold-ringed `CategoryCircles` loaded eagerly so all thumbnails render immediately.
+- Reusable `HeroCarousel` (`primary` 6 slides, `secondary` 2 slides) with crossfade, arrows, dot progress bar, touch swipe, pause-on-hover, ambient blurred backdrop for portrait artwork, and mobile-safe `2:1` framing with a bottom control strip (`<` dots `>`).
+- 5 gold-ringed `CategoryCircles` loaded eagerly so all thumbnails paint immediately.
 - 4 distinct curated homepage product grids (8 products each, zero overlap between `Premium Design` and `New Arrival`) with ornamental gold-dotted headings and `View All` buttons.
-- `ReelsCarousel` (`Watch & Shop`) featuring 8 vertical lookbook cards and an interactive lightbox modal with keyboard navigation, `StarRating`, `S–XL` size selector, `Add to cart`, `WishlistButton`, and `View product` link.
+- `ReelsCarousel` (`Watch & Shop`) featuring 8 vertical lookbook cards and an interactive lightbox modal with keyboard navigation, `StarRating`, `S–XL` size picker, `Add to cart`, `WishlistButton`, and `View product` link.
 - `ProductCard` with `Sale` pill, `% OFF` badge, Wishlist heart toggle, Quick Add button, star ratings, hover zoom, single keyboard tab stop, and `compact` mode.
 
 ### Collections, Search & Product Detail Pages
 - 13 collection definitions in `data/collections.json` with smart matchers and accurate item counts (no silent 48-item cap).
 - `CollectionBrowser` with Availability (`All` / `In Stock`), Min/Max `₹` price filters, 6-option sorting, `Default` (3-col) / `Zoom out` (6-col) density toggle, and progressive `Load more` pagination (24 items per batch).
-- Live uncached predictive `SearchModal` (`/api/search?v=2`, `no-store`) with quick chips, single clear `×` button, `Sale` pills, and strikethrough compare-at prices, plus `/search?q=` server page.
+- Live uncached predictive `SearchModal` (`/api/search?v=2`, `no-store`) with quick chips, single clear `×` button, `Sale` pills, and strikethrough compare-at prices, plus server-rendered `/search?q=` page.
 - Rich `ProductDetailClient` with breadcrumbs, zoomable gallery + lightbox, `SizeChartModal` (Standard Suit & Pent measurement tables), `XS–3XL` size pills, quantity stepper, `Add to cart`, `Buy it now`, Wishlist toggle, 2×2 trust badges, dynamic EMI estimate + tap-to-copy promo chips, expandable `Product Details` & `Shipping Information` accordions, local Customer Reviews with submission form (`localStorage`), `You may also like` related grid, and scroll-triggered sticky bottom Add-to-Cart bar.
 
 ### Cart, Multi-Address Book, Account & Store Pages
-- Slide-over `CartDrawer` (smooth slide + backdrop fade, free shipping bar, promo tip, variant size, qty stepper, trash remove, `View cart`, `Check out` → `/cart?checkout=1`).
+- Slide-over `CartDrawer` (smooth slide + backdrop fade, free shipping bar, promo tip, variant size, qty stepper, trash remove, `View cart`, `Check out` → `/cart?checkout=1`) layered properly above the PDP sticky bar.
 - 2-column `/cart` page with coupon accordion (`FIRSTORDER25` 25% off, `PREPAID10` 10% off), removable chip, `Estimated total ... INR`, and `You may also like` grid.
 - Shared `address-store.ts` (`localStorage` + `useSyncExternalStore`) supporting multiple saved addresses (`Home`, `Work`, `Other`) with Add, Edit, Delete, Set Default, and live selection across tabs:
   - `/account/addresses` — dedicated Saved Addresses management page.
@@ -184,11 +203,12 @@ A real walkthrough recorded directly from the running application (`http://local
 - [x] Persistent `/wishlist` page with Move to Cart & Remove
 - [x] Local demo login / register / sign-out with form validation (`src/components/AccountLoginForm.tsx`, `AccountRegisterForm.tsx`)
 - [x] REST API routes (`/api/site`, `/api/homepage`, `/api/products`, `/api/products/[handle]`, `/api/collections`, `/api/collections/[handle]`, `/api/search`, `/api/contact`, `/api/newsletter`)
-- [x] Contact & newsletter submissions persisted to JSON files under `data/`
+- [x] Contact & newsletter submissions persisted locally to JSON (gitignored)
 - [x] Fixed 100× price bug in `data/products.json` & `scripts/fetch-shopify-products.py` (`Rs. 1,979–4,999`)
 - [x] Clean Surat, Gujarat Indian store terms in `data/policies/terms-of-service.json`
 - [x] Styled `not-found.tsx` returning real HTTP `404` & `error.tsx` recovery boundary
 - [x] Per-route `generateMetadata` on dynamic & core pages
+- [x] Production `next build` verified & deployed live on Vercel (`https://kurti-ecommerce-website.vercel.app`)
 - [x] Unused starter SVGs removed from `public/`
 
 ### Pending / Missing / Suggested Features (`[ ]`)
@@ -204,7 +224,7 @@ A real walkthrough recorded directly from the running application (`http://local
 - [ ] **Category PNG Optimization:** Compress `public/assets/categories/*.png` (currently ~11 MB) to WebP/AVIF (<1 MB)
 - [ ] **Notifications & Support:** Transactional email/SMS/WhatsApp order confirmations & floating WhatsApp support widget
 - [ ] **SEO & Analytics Extras:** Dynamic `sitemap.xml`, `robots.txt`, JSON-LD `Product` schema & GA4 / Meta Pixel
-- [ ] **Production Build & E2E CI:** Run `next build` verification (with `cacheComponents: !isDev`) and automated Playwright tests in CI
+- [ ] **Automated CI / E2E Testing:** Add GitHub Actions workflow with Playwright regression tests and Vercel Git auto-deploy link
 - [ ] **Multi-Currency Support:** Optional USD/GBP currency selector alongside INR
 - [ ] **Project License File:** Add an explicit `LICENSE` file if publishing open-source
 
@@ -223,6 +243,7 @@ A real walkthrough recorded directly from the running application (`http://local
 | Linting | ESLint + `eslint-config-next` | `^10` / `16.5.3` |
 | Fonts | `Playfair Display`, `Noto Serif`, `Inter` (`next/font/google`) | Built-in |
 | Data / Persistence | Local JSON (`data/*.json`) + `localStorage` (`useSyncExternalStore`) | Zero external DB |
+| Hosting | Vercel (Production) | Live |
 | Sync Scripts | Python 3 + Bash (`scripts/`) | Optional |
 
 ### Dependencies (`package.json`)
@@ -230,17 +251,17 @@ A real walkthrough recorded directly from the running application (`http://local
 - **Runtime:** `next` (`16.5.3`), `react` (`19.3.1`), `react-dom` (`19.3.1`) — zero third-party UI, icon, state, or animation libraries.
 - **Dev:** `@tailwindcss/turbopack` (`4.3.3`), `tailwindcss` (`4.3.3`), `typescript` (`^5`), `eslint` (`^10`), `eslint-config-next` (`16.5.3`), `@types/node` (`^20`), `@types/react` (`^19`), `@types/react-dom` (`^19`).
 
-### Architecture & Key Integrations
+### Architecture & Integrations
 
-- **Catalog Layer (`src/lib/catalog.ts`):** Singleton in-memory JSON loader reading `site.json`, `products.json` (122 items), `collections.json` (13 definitions), `homepage.json`, and `navigation.json`. Includes `isKnownCollectionHandle`, `getProductsForCollection`, `resolveSectionProducts`, `getRelatedProducts`, and `getFeaturedProducts`.
+- **Catalog Layer (`src/lib/catalog.ts`):** Singleton in-memory JSON loader reading `site.json`, `products.json` (`122` items, `197900–499900` minor paise), `collections.json` (`13` definitions), `homepage.json`, and `navigation.json`. Exports `isKnownCollectionHandle`, `getProductsForCollection`, `resolveSectionProducts`, `getRelatedProducts`, and `getFeaturedProducts`.
 - **Client State (`ShopProvider.tsx`, `cart-types.ts`, `address-store.ts`):**
   - Cart items keyed by `handle::variant` persisted in `localStorage` (`jina-fashion-hub-cart`).
   - Wishlist persisted in `localStorage` (`jina-fashion-hub-wishlist`).
-  - Saved addresses persisted in `localStorage` (`jina-saved-addresses`, `jina-selected-address-id`) via `useSyncExternalStore` + custom event dispatch.
+  - Saved addresses persisted in `localStorage` (`jina-saved-addresses`, `jina-selected-address-id`) via `useSyncExternalStore` + custom event sync.
   - Demo account persisted in `localStorage` (`jina-demo-account`).
   - Local product reviews persisted per product handle (`jina-reviews::<handle>`).
-  - Welcome modal dismissal flag (`jina-welcome-dismissed`).
-- **Next.js Config (`next.config.ts`):** Enables `cacheComponents: !isDev` and `partialPrefetching: !isDev` for production, `images.unoptimized: isDev` for fast local dev, custom `deviceSizes: [640, 828, 1200]`, `imageSizes: [128, 256, 384]`, and Turbopack CSS loader `@tailwindcss/turbopack`.
+  - Welcome popup dismissal flag (`jina-welcome-dismissed`).
+- **Next.js Config (`next.config.ts`):** Uses `images.unoptimized: isDev` for fast local development, `deviceSizes: [640, 828, 1200]`, `imageSizes: [128, 256, 384]`, and Turbopack CSS loader `@tailwindcss/turbopack`. Production prerendering runs cleanly without experimental `cacheComponents`/`partialPrefetching` blocking dynamic routes.
 - **Asset Footprint (`public/assets/`):** `products/` (~32 MB, 122 images), `categories/` (~11 MB, 5 PNGs), `hero/` (~2.0 MB, 6 banners), `logo/` (~12 KB).
 
 ### Folder Structure
@@ -249,12 +270,10 @@ A real walkthrough recorded directly from the running application (`http://local
 jinafashionhub/
 ├── data/
 │   ├── collections.json            # 13 collection definitions
-│   ├── contact.json                # Contact page content
-│   ├── contact-submissions.json    # Persisted POST /api/contact records
+│   ├── contact.json                # Contact page content & email
 │   ├── footer.json                 # Footer blurb, links & newsletter config
 │   ├── homepage.json               # Hero slides, categories & 4×8 curated sections
 │   ├── navigation.json             # 7 primary nav items + 7 category submenu links
-│   ├── newsletter-subscribers.json # Persisted POST /api/newsletter emails
 │   ├── policies/                   # contact-information, privacy, refund, terms JSON
 │   ├── products.json               # 122 products (INR minor units: 197900–499900)
 │   └── site.json                   # Brand metadata, announcements & theme colors
@@ -302,31 +321,33 @@ jinafashionhub/
 | `GET` | `/api/collections` | Returns all 13 collections |
 | `GET` | `/api/collections/[handle]` | Returns collection + matched products or strict `404` |
 | `GET` | `/api/search` | Returns search index with compare-at prices (`Cache-Control: no-store, must-revalidate`) |
-| `POST` | `/api/contact` | Validates and appends message to `data/contact-submissions.json` |
-| `POST` | `/api/newsletter` | Validates and deduplicates email into `data/newsletter-subscribers.json` |
+| `POST` | `/api/contact` | Validates and appends message to `data/contact-submissions.json` (local/gitignored) |
+| `POST` | `/api/newsletter` | Validates and deduplicates email into `data/newsletter-subscribers.json` (local/gitignored) |
 
 ---
 
-## Setup Guide
+## Installation & Setup
 
 ### Prerequisites
 - **Node.js** `20+` (verified on `v24.22.1`)
 - **npm** `10+`
-- **Python 3** (optional, only if running catalog sync scripts)
+- **Python 3** (optional, only for catalog sync scripts)
 
-### 1. Install Dependencies
+### 1. Clone & Install Dependencies
 
 ```bash
+git clone https://github.com/webaddicted/kurti-ecommerce-website.git
+cd kurti-ecommerce-website
 npm install
 ```
 
 ### 2. Configuration
 
-No `.env` variables or external API keys are required for local development — all catalog data, policies, and navigation are loaded directly from `data/*.json`, and user cart/wishlist/address/demo-account state is stored in browser `localStorage`.
+No `.env` variables or external API keys are required for local development — all catalog data, policies, and navigation load from `data/*.json`, and cart/wishlist/address/demo-account state persists in browser `localStorage`.
 
-> Note: Because `src/lib/catalog.ts` caches JSON files in memory for speed, restart the dev server after editing `data/*.json` files.
+> Note: `src/lib/catalog.ts` caches JSON files in memory. Restart `npm run dev` after editing files under `data/`.
 
-### 3. Run in Development
+### 3. Run Locally
 
 ```bash
 npm run dev
@@ -334,7 +355,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### 4. Type Check, Lint & Production Build
+### 4. Verify, Build & Start Production Server
 
 ```bash
 npx tsc --noEmit
@@ -351,25 +372,15 @@ bash scripts/sync-catalog.sh
 
 ---
 
-## Roadmap
+## Roadmap & License
 
-1. **Payments & Orders:** Connect Razorpay checkout, webhook verification, and persistent order tracking (`/account/orders`).
+### Roadmap
+1. **Payments & Orders:** Integrate Razorpay checkout, webhook verification, and persistent order tracking (`/account/orders`).
 2. **Backend Migration:** Move JSON files and `localStorage` stores into PostgreSQL (Prisma/Supabase) or Shopify Storefront API.
 3. **Media Optimization:** Compress `public/assets/categories/*.png` to WebP/AVIF and support multi-image CDN galleries + MP4/HLS shoppable reels.
-4. **Auth & Reviews:** Replace local demo login and reviews with real authenticated accounts and verified buyer reviews.
-5. **Production Verification:** Add automated `next build` + Playwright E2E checks in CI/CD.
+4. **Auth & Verified Reviews:** Replace local demo login and reviews with authenticated user accounts and verified buyer reviews.
+5. **CI/CD & Observability:** Connect Vercel GitHub App for auto-deploy on push, add Playwright E2E checks, and enable error monitoring.
 
----
+### License
 
-## Verification Status
-
-- `npx tsc --noEmit` — **Passed (0 errors)**
-- `npm run lint` — **Passed (0 errors, 0 warnings)**
-- **Independent Browser QA (Pass 2)** — **8/8 checks passed** across `1440×900`, `1280×800`, and `390×844` (realistic pricing, uncached search modal with single clear icon, Cart Drawer z-index over PDP sticky bar, category dropdown click/hover/Escape, mobile hero framing, secondary banner CTA, genuine HTTP `404` responses, zero console/network/overflow errors).
-- **Note:** `npm run build` has not yet been executed in this session (`next.config.ts` enables `cacheComponents: !isDev` and `partialPrefetching: !isDev` for production builds).
-
----
-
-## License
-
-No `LICENSE` file is currently present in this repository. All project code is marked `"private": true` in `package.json`. Add a license (e.g., MIT) before distributing or publishing publicly. Brand logo, product photography, and store content belong to their respective owner (**Jina Fashion Hub**).
+No `LICENSE` file is currently present in this repository. The project is marked `"private": true` in `package.json`. Add a license (e.g., MIT) before distributing or publishing code openly. Brand logo, product photography, and store copy belong to their respective owner (**Jina Fashion Hub**).
